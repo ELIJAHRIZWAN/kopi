@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    --font-editorial: "Newsreader", Georgia, "Times New Roman", serif;
+  }
+
+  html {
+    background-color: #061c1a;
+    color: #f6f1e7;
+    font-family: var(--font-editorial);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #061c1a;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.pond-text-shadow {
+  text-shadow:
+    0 2px 18px rgba(3, 18, 16, 0.72),
+    0 1px 4px rgba(3, 18, 16, 0.55);
+}
+
+.pond-scrim {
+  background: radial-gradient(
+    ellipse 58% 50% at 50% 50%,
+    rgba(4, 22, 20, 0.36) 0%,
+    rgba(4, 22, 20, 0.16) 48%,
+    rgba(4, 22, 20, 0) 100%
+  );
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
